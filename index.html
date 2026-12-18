@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#090909" />
+  <meta name="description" content="Toyota Mark II JZX100 — японская легенда, рождённая для улиц и дрифта. История, характеристики и культура JZ." />
+  <title>JZX100 — Built Different</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="noise"></div>
+  <header class="topbar">
+    <a class="brand" href="#home"><span class="brand-mark">JZ</span><span>JZX<span class="red">100</span></span></a>
+    <nav class="nav" id="nav"><a href="#story">ИСТОРИЯ</a><a href="#engine">1JZ-GTE</a><a href="#specs">ХАРАКТЕРИСТИКИ</a><a href="#culture">КУЛЬТУРА</a></nav>
+    <a class="top-cta" href="#specs">ИЗУЧИТЬ МАШИНУ <span>↗</span></a>
+    <button class="menu-btn" id="menuBtn" aria-label="Открыть меню"><i></i><i></i></button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-grid"></div>
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="live-dot"></span> TOYOTA · 1996—2000 · JAPAN</p>
+        <h1>BUILT<br><em>DIFFERENT.</em></h1>
+        <p class="hero-sub">Не просто седан. Характер, который<br class="desktop-only"> невозможно спутать ни с чем.</p>
+        <div class="hero-actions"><a class="button button-red" href="#story">ПОГРУЗИТЬСЯ В ИСТОРИЮ <span>↘</span></a><span class="hero-index">01 <b>/</b> 05</span></div>
+      </div>
+      <div class="car-stage" id="carStage" aria-label="Стилизованная иллюстрация Toyota Mark II JZX100">
+        <div class="car-glow"></div>
+        <div class="car-shadow"></div>
+        <svg class="car-art" viewBox="0 0 1000 420" role="img" aria-label="Силуэт японского спортивного седана">
+          <defs>
+            <linearGradient id="body" x1="0" y1="0" x2="0.2" y2="1"><stop stop-color="#777"/><stop offset=".25" stop-color="#292929"/><stop offset=".62" stop-color="#111"/><stop offset="1" stop-color="#050505"/></linearGradient>
+            <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#59616a"/><stop offset=".35" stop-color="#14191e"/><stop offset="1" stop-color="#080a0c"/></linearGradient>
+            <linearGradient id="redline" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#590b10"/><stop offset=".5" stop-color="#ff2736"/><stop offset="1" stop-color="#5e080d"/></linearGradient>
+            <filter id="blur"><feGaussianBlur stdDeviation="12"/></filter>
+          </defs>
+          <ellipse cx="500" cy="340" rx="420" ry="25" fill="#ed1828" opacity=".18" filter="url(#blur)"/>
+          <path d="M80 270 L105 225 Q125 203 205 190 L315 105 Q350 79 415 77 L655 82 Q700 84 737 122 L820 190 L906 214 Q934 224 940 252 L928 294 L73 294 Z" fill="url(#body)" stroke="#858585" stroke-opacity=".55" stroke-width="3"/>
+          <path d="M290 183 L345 112 Q365 94 415 94 L506 97 L506 185 Z" fill="url(#glass)" stroke="#929292" stroke-opacity=".5" stroke-width="3"/>
+          <path d="M523 97 L649 102 Q684 105 712 137 L758 185 L523 185 Z" fill="url(#glass)" stroke="#929292" stroke-opacity=".5" stroke-width="3"/>
+          <path d="M510 96 L510 285 M276 188 L250 282 M765 190 L793 283" stroke="#777" stroke-opacity=".65" stroke-width="3" fill="none"/>
+          <path d="M92 256 L179 248 L185 270 L91 276 Z" fill="#d9e3e7" opacity=".8"/><path d="M822 237 L917 250 L912 270 L826 263 Z" fill="#ff2434"/>
+          <path d="M90 282 Q490 306 923 280" stroke="url(#redline)" stroke-width="6" fill="none"/>
+          <path d="M128 218 L226 204 L257 208 L246 225 L113 241 Z" fill="#090909" stroke="#555" stroke-width="2"/>
+          <path d="M748 205 L816 215 L859 235 L780 229 Z" fill="#0a0a0a" stroke="#555" stroke-width="2"/>
+          <path d="M350 191 L365 191 L357 278 L340 278 Z M685 193 L700 193 L710 278 L693 278 Z" fill="#aaa" opacity=".5"/>
+          <path d="M210 294 L230 275 L320 275 L340 294 M680 294 L700 275 L790 275 L812 294" fill="#080808"/>
+          <g><circle cx="278" cy="291" r="70" fill="#080808" stroke="#777" stroke-width="7"/><circle cx="278" cy="291" r="48" fill="#202020" stroke="#aaa" stroke-width="4"/><circle cx="278" cy="291" r="12" fill="#aaa"/><path d="M278 245 V337 M232 291 H324 M246 259 L310 323 M310 259 L246 323" stroke="#777" stroke-width="8"/></g>
+          <g><circle cx="745" cy="291" r="70" fill="#080808" stroke="#777" stroke-width="7"/><circle cx="745" cy="291" r="48" fill="#202020" stroke="#aaa" stroke-width="4"/><circle cx="745" cy="291" r="12" fill="#aaa"/><path d="M745 245 V337 M699 291 H791 M713 259 L777 323 M777 259 L713 323" stroke="#777" stroke-width="8"/></g>
+          <path d="M160 184 L276 179 M767 185 L836 198" stroke="#e9e9e9" stroke-opacity=".3" stroke-width="3"/>
+          <path d="M410 78 L630 81" stroke="#eee" stroke-opacity=".35" stroke-width="3"/>
+        </svg>
+        <div class="car-caption"><span>JZX100 / TOURER V</span><span>SCROLL TO ROTATE ↓</span></div>
+      </div>
+      <div class="hero-bottom"><span>THE SPIRIT OF THE 90s</span><span>35° 41' 22.2" N &nbsp; 139° 41' 30.1" E</span><span>SCROLL TO EXPLORE ↓</span></div>
+      <div class="vertical-label">JAPANESE DOMESTIC MARKET</div>
+    </section>
+
+    <section class="intro section-pad" id="story">
+      <div class="section-kicker"><span>01 / THE LEGEND</span><span>ОТ ТОКИО ДО ВСЕГО МИРА</span></div>
+      <div class="intro-layout"><h2>СДЕРЖАННЫЙ<br>СНАРУЖИ.<br><span class="outline">БЕЗУМНЫЙ</span><br>ВНУТРИ.</h2><div class="intro-text"><p class="big-copy">Девяностые подарили миру машины с характером. JZX100 стал одной из них.</p><p>Mark II шестого поколения объединил комфорт большого японского седана и платформу, которая идеально раскрылась в руках энтузиастов. Сдержанный силуэт, задний привод и легендарная серия JZ сделали его культовым далеко за пределами Японии.</p><div class="stat-line"><div><strong>1996</strong><small>НАЧАЛО ВЫПУСКА</small></div><div><strong>RWD</strong><small>ЗАДНИЙ ПРИВОД</small></div><div><strong>JZ</strong><small>ЛЕГЕНДАРНЫЙ МОТОР</small></div></div></div></div>
+    </section>
+
+    <section class="engine-section section-pad" id="engine">
+      <div class="section-kicker"><span>02 / THE HEART</span><span>POWERED BY JZ</span></div>
+      <div class="engine-heading"><p class="eyebrow red-text">TOURER V · 1JZ-GTE</p><h2>ШЕСТЬ ЦИЛИНДРОВ.<br><em>ОДНА ЛЕГЕНДА.</em></h2></div>
+      <div class="engine-layout"><div class="engine-visual"><div class="engine-ring ring-one"></div><div class="engine-ring ring-two"></div><div class="engine-core"><span>1JZ</span><small>GTE</small></div><div class="engine-tag">INLINE 6 / TWIN TURBO</div></div><div class="engine-info"><p>Турбированный рядный шестицилиндровый двигатель, который стал основой тысяч проектов по всему миру.</p><div class="power-number"><strong>280</strong><span>PS<br>FACTORY RATING</span></div><div class="engine-specs"><div><span>РАБОЧИЙ ОБЪЁМ</span><b>2 491 см³</b></div><div><span>КОНФИГУРАЦИЯ</span><b>Рядная «шестёрка»</b></div><div><span>НАДДУВ</span><b>Две турбины</b></div><div><span>ПРИВОД</span><b>Задний · FR</b></div></div><p class="fine-print">Заводские показатели зависят от рынка и года выпуска. Указана версия Tourer V.</p></div></div>
+    </section>
+
+    <section class="spec-section section-pad" id="specs">
+      <div class="section-kicker"><span>03 / THE NUMBERS</span><span>ENGINEERED TO MOVE</span></div>
+      <div class="spec-title"><h2>ЦИФРЫ<br><span class="outline">ГОВОРЯТ.</span></h2><p>Техническая база, которая объясняет, почему JZX100 до сих пор остаётся желанным проектом.</p></div>
+      <div class="spec-grid"><article class="spec-card spec-feature"><span class="card-no">01 — PLATFORM</span><strong>JZX100</strong><p>Шестое поколение Mark II. Классический японский седан с продольным расположением двигателя.</p><span class="card-watermark">100</span></article><article class="spec-card"><span class="card-no">02 — TRANSMISSION</span><strong>5MT</strong><p>Механическая коробка передач на версии Tourer V.</p></article><article class="spec-card"><span class="card-no">03 — LAYOUT</span><strong>FR</strong><p>Двигатель спереди. Ведущие колёса сзади.</p></article><article class="spec-card"><span class="card-no">04 — ERA</span><strong>90s</strong><p>Золотая эпоха японских спортивных седанов.</p></article><article class="spec-card"><span class="card-no">05 — ENGINE</span><strong>2.5L</strong><p>Рядный шестицилиндровый 1JZ-GTE.</p></article></div>
+    </section>
+
+    <section class="culture-section" id="culture"><div class="culture-image"><div class="culture-overlay"></div><div class="culture-content"><p class="eyebrow">04 / AFTER DARK</p><h2>НЕ ДЛЯ ВСЕХ.<br><em>И В ЭТОМ СМЫСЛ.</em></h2><p>Ночная трасса. Запах прогретой резины. Город, который никогда не спит. JZX100 давно стал частью культуры, где важны не цифры на бумаге, а то, что ты строишь своими руками.</p><a class="text-link" href="#footer">RESPECT THE CULTURE <span>↗</span></a></div><div class="culture-stamp">TOKYO<br>UNDERGROUND<br><b>1998</b></div></div></section>
+
+    <section class="closing section-pad"><p class="eyebrow">05 / END OF TRANSMISSION</p><h2>THE ROAD<br>IS <em>YOURS.</em></h2><p>Легенды не заканчиваются. Они переходят из рук в руки.</p><a class="button button-red" href="#home">В НАЧАЛО ↑</a></section>
+  </main>
+  <footer id="footer"><a class="brand" href="#home"><span class="brand-mark">JZ</span><span>JZX<span class="red">100</span></span></a><span>BUILT DIFFERENT. DRIVEN FOREVER.</span><span>UNOFFICIAL ENTHUSIAST PROJECT · 2026</span></footer>
+  <script src="script.js"></script>
+</body>
+</html>
